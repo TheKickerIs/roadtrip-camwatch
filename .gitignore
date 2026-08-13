@@ -1,0 +1,8 @@
+config.json
+.state/camlist_full.json
+.state/dot_map.html
+.state/geotrigger_cooldown.json
+.state/webhook_token.txt
+captures/
+__pycache__/
+*.pyc

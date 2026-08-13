@@ -1,0 +1,19 @@
+{
+  "bi_host": "http://192.168.1.10:81",
+  "bi_user": "admin",
+  "bi_pass": "changeme",
+  "bi_record_dirs": ["C:\\BlueIris\\New", "C:\\BlueIris\\Stored"],
+
+  "ha_base_url": "http://homeassistant.local:8123",
+  "ha_token": "your-long-lived-access-token",
+  "phone_entity": "device_tracker.your_phone",
+
+  "ffmpeg_path": "C:\\ffmpeg\\bin\\ffmpeg.exe",
+
+  "threshold_mi": 0.10,
+  "cooldown_sec": 1200,
+  "poll_sec": 20,
+  "requested_pad_sec": 15,
+  "safety_margin_sec": 20,
+  "webhook_port": 8813
+}

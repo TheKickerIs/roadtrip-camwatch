@@ -1,0 +1,410 @@
+{
+  "TA061": {
+    "lat": 42.48272,
+    "lon": -73.66856,
+    "road": "I-90 - Berkshire Connector",
+    "label": "I-90 MP 006.50 WB Berkshire Connector at Interchange B1 (Albany/Hudson/Rensselaer)"
+  },
+  "TA069": {
+    "lat": 42.51567,
+    "lon": -73.78917,
+    "road": "I-87 - NYS Thruway",
+    "label": "I-87 MP 133.60 NB at Interchange 21A (Berkshire Connector)"
+  },
+  "TA070": {
+    "lat": 42.53454,
+    "lon": -73.78364,
+    "road": "I-87 - NYS Thruway",
+    "label": "I-87 MP 134.90 NB at Interchange 22 (Selkirk)"
+  },
+  "R1061": {
+    "lat": 42.64556,
+    "lon": -73.71132,
+    "road": "I-90",
+    "label": "I-90 Between Exits 8-9"
+  },
+  "R1062": {
+    "lat": 42.60105,
+    "lon": -73.68135,
+    "road": "I-90",
+    "label": "I-90 Between Exits 10-9"
+  },
+  "R1064": {
+    "lat": 42.891503,
+    "lon": -73.779909,
+    "road": "I-87 Northway",
+    "label": "I-87 Between Exits 10-9"
+  },
+  "R1066": {
+    "lat": 42.506838,
+    "lon": -73.687849,
+    "road": "I-90",
+    "label": "I-90 Westbound at Schodack Text Area"
+  },
+  "R1068": {
+    "lat": 42.761237,
+    "lon": -73.698269,
+    "road": "NY 787",
+    "label": "NY 787 at Dyke Ave"
+  },
+  "R1067": {
+    "lat": 42.749962,
+    "lon": -73.699007,
+    "road": "NY 787",
+    "label": "NY 787 at Tibbits Ave"
+  },
+  "R1048": {
+    "lat": 42.7603,
+    "lon": -73.7542,
+    "road": "NY 7",
+    "label": "US 7 at Old Loudon Road"
+  },
+  "R1049": {
+    "lat": 42.66883,
+    "lon": -73.75005,
+    "road": "I-90",
+    "label": "I-90 at Lark/Dove Bridge"
+  },
+  "R1050": {
+    "lat": 42.71071,
+    "lon": -73.81951,
+    "road": "910B",
+    "label": "Wolf Rd South at Colonie Center"
+  },
+  "R1054": {
+    "lat": 42.69339,
+    "lon": -73.82871,
+    "road": "I-90",
+    "label": "I-90 at Exit 2"
+  },
+  "R1055": {
+    "lat": 42.71568,
+    "lon": -73.81156,
+    "road": "910B",
+    "label": "Wolf Rd at Sand Creek Rd"
+  },
+  "R1056": {
+    "lat": 42.81336,
+    "lon": -73.96432,
+    "road": "I-890",
+    "label": "I-890 Eastbound Exit 3"
+  },
+  "R1057": {
+    "lat": 42.7887,
+    "lon": -73.92451,
+    "road": "I-890",
+    "label": "I-890 Westbound Exit 7"
+  },
+  "R1058": {
+    "lat": 42.67505,
+    "lon": -73.80374,
+    "road": "NY 85",
+    "label": "NY 85 at State Office Campus"
+  },
+  "R1059": {
+    "lat": 42.8402,
+    "lon": -73.77044,
+    "road": "I-87 Northway",
+    "label": "I-87 NB Exit 8A at Grooms Rd"
+  },
+  "R1060": {
+    "lat": 42.659225,
+    "lon": -73.721066,
+    "road": "I-90",
+    "label": "I-90 Between Exits 8-6A"
+  },
+  "R1077": {
+    "lat": 42.762814,
+    "lon": -73.755563,
+    "road": "US 9",
+    "label": "US 9 at Columbia Street Ext"
+  },
+  "R1078": {
+    "lat": 42.68368,
+    "lon": -73.84426,
+    "road": "I-87 Northway",
+    "label": "I-87 NB/SB in Median @ US 20"
+  },
+  "R1079": {
+    "lat": 42.769003,
+    "lon": -73.69767,
+    "road": "NY 787",
+    "label": "NY 787 at Bridge Avenue"
+  },
+  "R1080": {
+    "lat": 42.77422,
+    "lon": -73.6964,
+    "road": "NY 787",
+    "label": "NY 787 at Ontario Street"
+  },
+  "R1081": {
+    "lat": 42.77547,
+    "lon": -73.697469,
+    "road": "NY 787",
+    "label": "NY 787 at New Courtland Street"
+  },
+  "R1082": {
+    "lat": 42.838154,
+    "lon": -73.742116,
+    "road": "US 9",
+    "label": "US 9 at Grooms Rd and Guideboard Rd"
+  },
+  "R1083": {
+    "lat": 42.756339,
+    "lon": -73.776043,
+    "road": "NY 7",
+    "label": "NY 7 WB at Wade Road"
+  },
+  "R1084": {
+    "lat": 42.63755,
+    "lon": -73.74837,
+    "road": "US 9 & 20",
+    "label": "US 9 & 20 EB at the Dunn Memorial Bridge"
+  },
+  "R1027": {
+    "lat": 42.852525,
+    "lon": -73.773147,
+    "road": "I-87 Northway",
+    "label": "I-87 NB @ Sitterly Road"
+  },
+  "R1032": {
+    "lat": 42.783504,
+    "lon": -74.028019,
+    "road": "I-88",
+    "label": "I-88 EB Exit 25 / TWY Exit 25A"
+  },
+  "R1086": {
+    "lat": 42.8671,
+    "lon": -73.9032,
+    "road": "Glenridge Rd (914V)",
+    "label": "Glenridge Rd EB | West of Bridge"
+  },
+  "R1087": {
+    "lat": 42.8673,
+    "lon": -73.9017,
+    "road": "Glenridge Rd (914V)",
+    "label": "Glenridge Rd WB | East of Bridge"
+  },
+  "R1011": {
+    "lat": 42.76262,
+    "lon": -73.762142,
+    "road": "I-87 Northway",
+    "label": "I-87 NB at Exit 7 - NY 7"
+  },
+  "R1012": {
+    "lat": 42.723345,
+    "lon": -73.807952,
+    "road": "I-87 Northway",
+    "label": "I-87 SB Between Exits 3 & 2"
+  },
+  "R1013": {
+    "lat": 42.687355,
+    "lon": -73.809789,
+    "road": "I-90",
+    "label": "I-90 at Exit 3 (State Office Campus)"
+  },
+  "R1014": {
+    "lat": 42.86211,
+    "lon": -73.775567,
+    "road": "I-87 Northway",
+    "label": "I-87 at Exit 9 NY 146 (Clifton Park)"
+  },
+  "R1015": {
+    "lat": 42.710574,
+    "lon": -73.824542,
+    "road": "I-87 Northway",
+    "label": "I-87 at Exit 2 (NY 5 - Central Avenue)"
+  },
+  "R1016": {
+    "lat": 42.730574,
+    "lon": -73.790625,
+    "road": "I-87 Northway",
+    "label": "I-87 NB at Exit 4 (NY 155, Airport)"
+  },
+  "R1017": {
+    "lat": 42.635035,
+    "lon": -73.761153,
+    "road": "I-787",
+    "label": "I-787 SB at Exit 2 (Port of Albany)"
+  },
+  "R1018": {
+    "lat": 42.712505,
+    "lon": -73.704796,
+    "road": "I-787",
+    "label": "I-787 SB Between Exits 8 & 7 (Watervliet Arsenal)"
+  },
+  "R1019": {
+    "lat": 42.633325,
+    "lon": -73.770778,
+    "road": "I-787",
+    "label": "I-787 SB at Exit 1 (Thruway/US 9W)"
+  },
+  "R1020": {
+    "lat": 42.7297,
+    "lon": -73.6995,
+    "road": "I-787",
+    "label": "I-787 at Congress Street Bridge (NY 2)"
+  },
+  "R1041": {
+    "lat": 42.723987,
+    "lon": -73.799457,
+    "road": "Wolf Rd (910B)",
+    "label": "Wolf Rd NB at Marcus Blvd"
+  },
+  "R1043": {
+    "lat": 42.63967,
+    "lon": -73.746028,
+    "road": "NY 151",
+    "label": "NY 151 (3rd Avenue) at Dunn Bridge Ramp"
+  },
+  "R1044": {
+    "lat": 42.65483,
+    "lon": -73.694057,
+    "road": "US 4",
+    "label": "US 4 at NY 43"
+  },
+  "R1045": {
+    "lat": 42.65426,
+    "lon": -73.699422,
+    "road": "NY 43",
+    "label": "NY 43 at Washington Avenue"
+  },
+  "R1046": {
+    "lat": 42.67587,
+    "lon": -73.747573,
+    "road": "US 9",
+    "label": "US 9 at NY 377 (Northern Boulevard)"
+  },
+  "R1021": {
+    "lat": 42.700549,
+    "lon": -73.707471,
+    "road": "I-787",
+    "label": "I-787 NB at Exit 7/Troy-Menands Bridge (NY 378)"
+  },
+  "R1024": {
+    "lat": 42.675137,
+    "lon": -73.760027,
+    "road": "I-90",
+    "label": "I-90 WB Between Exits 6 and 5A"
+  },
+  "R1025": {
+    "lat": 42.681358,
+    "lon": -73.773402,
+    "road": "I-90",
+    "label": "I-90 at Exit 5A (Corporate Woods Boulevard)"
+  },
+  "R1026": {
+    "lat": 42.687206,
+    "lon": -73.798518,
+    "road": "I-90",
+    "label": "I-90 WB at Exit 4 (Central Ave Overpass)"
+  },
+  "R1028": {
+    "lat": 42.694323,
+    "lon": -73.830425,
+    "road": "I-90",
+    "label": "I-90 WB Between Exits 2 and 1 (Fuller Road overpass)"
+  },
+  "R1030": {
+    "lat": 42.766801,
+    "lon": -73.815221,
+    "road": "NY 7",
+    "label": "NY 7 at Albany-Shaker Road"
+  },
+  "R1001": {
+    "lat": 42.666139,
+    "lon": -73.733011,
+    "road": "I-787",
+    "label": "PIB I-90 @ I-787"
+  },
+  "R1002": {
+    "lat": 42.7866737,
+    "lon": -73.757652,
+    "road": "I-87 Northway",
+    "label": "I-87 South of Mohawk River (Twin Bridges)"
+  },
+  "R1003": {
+    "lat": 42.792636,
+    "lon": -73.762889,
+    "road": "I-87 Northway",
+    "label": "I-87 North of Mohawk River (Twin Bridges)"
+  },
+  "R1004": {
+    "lat": 42.75317,
+    "lon": -73.769617,
+    "road": "I-87 Northway",
+    "label": "I-87 at Exit 6 - NY 7 and NY 2"
+  },
+  "R1005": {
+    "lat": 42.697926,
+    "lon": -73.837225,
+    "road": "I-87 Northway",
+    "label": "I-87 at I-90 / Thruway Exit 24"
+  },
+  "R1006": {
+    "lat": 42.742022,
+    "lon": -73.697262,
+    "road": "I-787",
+    "label": "I-787 at NY 7"
+  },
+  "R1007": {
+    "lat": 42.682437,
+    "lon": -73.7848,
+    "road": "I-90",
+    "label": "I-90 at Exit 5 (Everett Road)"
+  },
+  "R1008": {
+    "lat": 42.648848,
+    "lon": -73.759051,
+    "road": "I-787",
+    "label": "I-787"
+  },
+  "R1009": {
+    "lat": 42.6491,
+    "lon": -73.7592,
+    "road": "I-787",
+    "label": "I-787 from the north side of the Corning Tower"
+  },
+  "R1010": {
+    "lat": 42.756718,
+    "lon": -73.735943,
+    "road": "NY 7",
+    "label": "NY 7 at Miller Rd"
+  },
+  "R1038": {
+    "lat": 42.758445,
+    "lon": -73.757649,
+    "road": "US 9",
+    "label": "US 9 at Sparrowbush Road"
+  },
+  "R1039": {
+    "lat": 42.78331,
+    "lon": -73.744397,
+    "road": "US 9",
+    "label": "US 9 at Boght Road"
+  },
+  "R1040": {
+    "lat": 42.82386,
+    "lon": -73.732896,
+    "road": "US 9",
+    "label": "US 9 at Crescent Vischer Ferry Road"
+  },
+  "R1052": {
+    "lat": 42.68398,
+    "lon": -73.84729,
+    "road": "US 20",
+    "label": "US 20 @ Church Rd"
+  },
+  "R1053": {
+    "lat": 42.6967,
+    "lon": -73.84291,
+    "road": "I-90",
+    "label": "I-90 at the Exit 24 Tolls"
+  },
+  "R1034": {
+    "lat": 42.717846,
+    "lon": -73.807941,
+    "road": "Wolf Rd (910B)",
+    "label": "Wolf Rd SB at Computer Drive"
+  }
+}
